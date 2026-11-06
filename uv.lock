@@ -1,0 +1,36 @@
+version = 1
+revision = 3
+requires-python = ">=3.11, <3.13"
+
+[[package]]
+name = "biomni-vienna-rna"
+version = "0.1.0"
+source = { editable = "." }
+dependencies = [
+    { name = "viennarna" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "viennarna", specifier = ">=2.7,<3" }]
+
+[[package]]
+name = "viennarna"
+version = "2.8.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/48/4e/80501a0111625879a674fee8b2e84c1276f69e56891d3469099f63f260ef/viennarna-2.8.0.tar.gz", hash = "sha256:689601d1de63fd3c19121540a3384646ca1a1c01b4fd1dc4893bf3a16876a2b0", size = 6405998, upload-time = "2026-11-06T18:31:43.592Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/2b/55/9e7ba9d3d809bd06af1db7e5e84014dc05ad36ca8910ee05cf6e20527b8e/viennarna-2.8.0-cp311-cp311-macosx_10_15_x86_64.whl", hash = "sha256:7c39e5fba5d3f6691ecacdd4dcb7800b0754114610b312ed70ae7ef796e81e01", size = 2708158, upload-time = "2026-11-06T18:30:35.937Z" },
+    { url = "https://files.pythonhosted.org/packages/30/ad/d8ba031d3905c433c48a71ccdf5b118e0e8cf520047a57954a73d1c58943/viennarna-2.8.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:7a10122e2df905ff6afa10ae0f696dd4f03cbe213840037d04e80b1f61bbd0c9", size = 2506876, upload-time = "2026-11-06T18:30:37.411Z" },
+    { url = "https://files.pythonhosted.org/packages/7a/47/6a877f411721175356f807b608f2d1fe1aa6638a7fe7e1467be7ab2a5686/viennarna-2.8.0-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:c53bbf5a81d7f77ecb7811ce80d23cce545887833fa3b735cb88a7296736b8c4", size = 13452387, upload-time = "2026-11-06T18:30:39.04Z" },
+    { url = "https://files.pythonhosted.org/packages/49/bd/23cc050e5b981a299e762ed25935b697fd636399deb9f8de214525789c17/viennarna-2.8.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:57e21ca00e2e6e8b3d32b8108c69f36e6ff759c4a0485e274d97a066d7629e7b", size = 13926105, upload-time = "2026-11-06T18:30:41.163Z" },
+    { url = "https://files.pythonhosted.org/packages/b0/f1/938fc2dc25ec4013c8191b34efe1dbb8fc509b9475f7ff64020d8f70aee6/viennarna-2.8.0-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:60e84c73fcd76ace54ec1914468b6b09216f61f8cce8d4804306365401f373d4", size = 14091184, upload-time = "2026-11-06T18:30:43.18Z" },
+    { url = "https://files.pythonhosted.org/packages/f9/4a/74f6262ac368226f562a57830aaad38448762eb4d29b2ec0700c0a6f62e6/viennarna-2.8.0-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:89ab6e53e02eb6b81630aa5e2b73b6f3d6e84cd6aa7eae5d1db3ccb76c9c8d8f", size = 14690902, upload-time = "2026-11-06T18:30:45.247Z" },
+    { url = "https://files.pythonhosted.org/packages/d6/40/967c37fc0fe133a2454ea90c50ade8b96a4932ac7dd158c2ace7c94d45ed/viennarna-2.8.0-cp311-cp311-win_amd64.whl", hash = "sha256:f8c71e98658626fc61f86862adf80088b41a92719f58b3a739b043d915e91eaa", size = 2182628, upload-time = "2026-11-06T18:30:47.712Z" },
+    { url = "https://files.pythonhosted.org/packages/b0/c1/eecd8581b6a9c22eb71cfa709213db7faeeb6887a6e077f6b973e2df8489/viennarna-2.8.0-cp312-cp312-macosx_10_15_x86_64.whl", hash = "sha256:9b45956d22f8d635a8f537450927cb780428cf508800dcc6ca3606b48bd7f680", size = 2709428, upload-time = "2026-11-06T18:30:48.964Z" },
+    { url = "https://files.pythonhosted.org/packages/1f/2e/980f07e68dfd970031c2a19e7a3aefbd0ba388d87cc4cb792aff5d69a0b4/viennarna-2.8.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:5a34f0a35a15880ebb080ebb0e203413e9d6a51826c515fc42f4350fcd3ed5db", size = 2507531, upload-time = "2026-11-06T18:30:50.38Z" },
+    { url = "https://files.pythonhosted.org/packages/ad/af/645052310c9f07ff91bcf3c7e113ce6d12d39ae079ad0a2efe0969bf3faf/viennarna-2.8.0-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:95b179a7e5eed5688fec0a1eb9c24bb967623a6f0252f60ce0bae79f394f5807", size = 13439891, upload-time = "2026-11-06T18:30:51.758Z" },
+    { url = "https://files.pythonhosted.org/packages/ba/de/6b7e27d2deade7253778651412fc0325f22fd608205ccc57f829bf88c39e/viennarna-2.8.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:e474079a8d3bbd15fc0d3a05c81717ba590af58d11a8ab905835510f79e4f901", size = 13915803, upload-time = "2026-11-06T18:30:53.971Z" },
+    { url = "https://files.pythonhosted.org/packages/3d/6f/0acafd0dad98a22a531c333dc0b94f0616237bd9d417626178bb189e2874/viennarna-2.8.0-cp312-cp312-musllinux_1_2_aarch64.whl", hash = "sha256:e223ca16c46f3fa7fb1f2a883e6e6a62d54deed9908d9955660a9e8254f6a7b8", size = 14082357, upload-time = "2026-11-06T18:30:55.983Z" },
+    { url = "https://files.pythonhosted.org/packages/14/65/ee3f11365539e813e71e764059e476559a1cecbc389d7234ed69a340f538/viennarna-2.8.0-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:2f36cc8d47ac62532864892436a982795f36e728affdb8fb6aa9904ee53ac32a", size = 14666812, upload-time = "2026-11-06T18:30:58.098Z" },
+    { url = "https://files.pythonhosted.org/packages/e7/89/7e90da73a7cedc166ea0f4f46a97e8d62a204a85bad944704c322b424947/viennarna-2.8.0-cp312-cp312-win_amd64.whl", hash = "sha256:bb606f12156fb721427001972c1b7efe297dff969b38f8c24ed5e3dee3084ec8", size = 2184896, upload-time = "2026-11-06T18:31:00.235Z" },
+]

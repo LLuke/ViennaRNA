@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biomni-vienna-rna"
+version = "0.1.0"
+description = "uv-managed ViennaRNA binding for Biomni (provides the `RNA` module used by biomni.tool.microbiology)"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+license = "Apache-2.0"
+authors = [{ name = "Biomni port" }]
+dependencies = [
+    # ViennaRNA ships the `RNA` Python module. The conda reference environment used
+    # viennarna 2.7.0 from conda-forge; the PyPI distribution "ViennaRNA" is the
+    # same upstream project and publishes macOS arm64 wheels for cp311/cp312.
+    "ViennaRNA>=2.7,<3",
+]
+
+[project.urls]
+Upstream = "https://github.com/ViennaRNA/ViennaRNA"
+Upstream-PyPI = "https://pypi.org/project/ViennaRNA/"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.uv]
+package = true

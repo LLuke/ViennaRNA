@@ -1,9 +1,0 @@
-import os, sys
-
-VERSION_NUMBER = "@VERSION@"
-
-def addSwigInterfacePath():
-    sys.path.insert(0, os.path.join('@top_builddir@', 'interfaces/Python'))
-
-def getDataDirPath():
-    return os.path.join("@top_srcdir@", "tests/data/")
